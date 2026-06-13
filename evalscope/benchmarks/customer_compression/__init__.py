@@ -1,0 +1,1 @@
+from .customer_compression_adapter import CustomerCompressionAdapter
